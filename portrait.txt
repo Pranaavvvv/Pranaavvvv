@@ -1,0 +1,41 @@
+
+                 @@8
+                 8@@@@8C
+                  08@@@8L
+                   0@@@@@8C
+                   1G88@@@@
+                   ;;tG88G;                                         0@@
+                   ;;;iCL1;                           ii;;;;;;;;;;t08C0
+                   iiii1ff;                  ;;;;;;;;;;;;;;;;;;;1G@0CLG
+                   i;;;;;ti;;        ;;;;;;;;;;;;;;;;;;;;;;;i1tL0GLffCL
+                   tti;;;;;;;;    ;;;;;;i;;;;i;;;;;;;;;;;;;;1C8GCLftfCt1
+                   ttfti;;;;;;;;;i;;;;;t@;;;;;;;;;;;;;;;;;;fCGCCCLLfGCf1
+                   ;;1i;;;;;;;;.;;;;;;;L@L;;;;;;;;;;;;;;;;CGCLftfCCC0Lti
+                 i1i;;i;;;;;;;;;;i;;LC1G00;;;;;;;;;;;;;;;11t1tfftiLC0Lt1
+                i1111;i;;;;;;;;;f0G@@0GGG0C;;;;;;;;;;;;;;;ii;i;;;f08@0f
+               iii1t11i;;;;;;;;10@880000Ct;;;;;t;;;;;;;1i11i;iiLG0@@@@t
+               ;ii11tt;;;t1tfLLC088GG088Ci;;1;;it;;;;i11tfffLGGG08@@@8
+          ;....;iiitti;;;tf1tLLLC0GCC08@8f;tf;;1ti11iiiii1fLLCCG000@@G
+        .......;;i1tt1ii1ft1tCCCC0LLCG08@0ffCC1i;1fitt11ii1fGG@88CG@@0
+        ............;;;1tff1fCCCCGfC000088CG080tiitf00GCftLC08@@@1i@@@@8
+        ................;;i1fLLCLtL80CG8@8CLfti;;;;;;;;i1tfLfttf;;;@@@@@@@f
+        ;....................;;;;;;;;;......................;iG8@@@@@@@@@@@
+         ..................................................;G8GGCG888@@@@@@
+          .................................................ifti1fLCCG88@@@@0
+           ;..................;;;.........................;;;;;;ti;tC08@@@@@0
+           1;...............;1fLL1;........................;;;;;;;iifC8@@@@@@@
+           ;1f1;...........;1tffL0C;.......................;;ii;;;;;;fLGC8@@@@8
+           ;ii1tf1;;;..;;11;;1ffLGCLt;.................;;t1;;;;;;;;;;1ifC8@8@@@G
+           iii111111fftLLf1;;;;;;;;fG0Gi;;;......;;;1fLf1t1;;;;;i;;;;;;fC088@@@@f
+           1111iiii;ittt1tft;;;;;tLCLCCGGGGCCCCCLftt1111iii1;;;;;;;;;;;;fG088@@@@f
+          1tt11iii;;;;;i1fffL1;;tCCCffLLCLCCCGLft111111111i1iii;;;;;;;;1tCG008@@@8
+         ;1t11111iiii;;;;;i11i;;itLLLfLLGG00Gfi1111tttttttt1ii;;;;;;;;;;;1LL00@@@@
+        ;11111t1t11iiii;;;;;;i1i;iitffLLfff111tfftttti;;;;;;;;;;;;;;;;;;;;itLG@@@@C
+       i11111t11tt111111i1;;;;;;;i;;;;;ii;1i;i;11;;;1111111t1ii;;;ii;;;;;;;1LG8@@@@1
+      i11ti1ttt1t111tt1tt11111i;;i;iii1i11tffttttffffffftt1t1ii;;;iii;;iii;1G88@@@@t
+      111111ftftt1111ttttttttt1ttftLfLt;1LLLLLLLLCLLLLffftt11i;;i1i;ii;11i1tG8@@@@@f;;
+     i1tfttfffLftitttt1ii11ttffffftLLf;ifLffLttLfLLCLLfffft11i;i11ii111tftfLC0@@@@@Cii
+    11ii1ittftffftt1tftt1ttttft111tLt;ttfLLCi;tLfffLffffttt1;;11tiiittttLLLCGG08@@@C;;
+   ;11111ttt11ffLCLffftt11iii;tLff1;;fGtCffGfLLf111i1fff1i;;;ift1iiitttffLLCCG00@@@0;;
+  ;1t1tffLLCLft111tttLLf1;;;;;;1ftitfCCCGLtCf1;;tftittLLf1;;;1Lft1ii1tffffLCC0008@@@1;
+  tttfftff1ttLLLCCf;;;LC1tiii;;;;iLCCttt1iLLf;iGLLLf11tLf1ii;iLftt11ttffLLLCG008@@@@G;
