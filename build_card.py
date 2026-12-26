@@ -58,7 +58,7 @@ INFO = [
     ("NeuralFlow", "Autonomous AutoML orchestrator"),
     None,
     "Contact",
-    ("Portfolio", "pranaavvvvv-delta.vercel.app"),
+    ("Portfolio", "pranavd.xyz"),
     ("LinkedIn", "pranav-dharwadkar-7051b4293"),
     None,
     "GitHub Stats",
